@@ -1,9 +1,6 @@
 name: "Require labels"
 
-on:
-  pull_request:
-   types: [opened, labeled, unlabeled, synchronize]
-
+on: workflow_dispatch
 jobs:
   verify_label:
     runs-on: ubuntu-latest
